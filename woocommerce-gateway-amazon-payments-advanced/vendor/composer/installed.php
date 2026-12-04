@@ -3,7 +3,7 @@
         'name' => 'woocommerce/woocommerce-gateway-amazon-payments-advanced',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '253eaedec48843767a896a7eeeccc5d508479404',
+        'reference' => '3325dfb21c1e21fabbfbe97b59b56fd09a144418',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'amzn/amazon-pay-api-sdk-php' => array(
-            'pretty_version' => '2.8.0',
-            'version' => '2.8.0.0',
-            'reference' => '50fc7f2193b00e4abea1fc3e614dbcc2103a0860',
+            'pretty_version' => '2.8.1',
+            'version' => '2.8.1.0',
+            'reference' => 'dee8741daaa576dae28518ff8677ec5c01755c95',
             'type' => 'library',
             'install_path' => __DIR__ . '/../amzn/amazon-pay-api-sdk-php',
             'aliases' => array(),
@@ -49,7 +49,7 @@
         'woocommerce/woocommerce-gateway-amazon-payments-advanced' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '253eaedec48843767a896a7eeeccc5d508479404',
+            'reference' => '3325dfb21c1e21fabbfbe97b59b56fd09a144418',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
